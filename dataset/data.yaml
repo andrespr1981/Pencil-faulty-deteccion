@@ -1,0 +1,5 @@
+names:
+  0: pen
+path: C:\Users\andre\OneDrive\Documents\Pencil-faulty-deteccion\dataset
+train: images/train
+val: images/val
