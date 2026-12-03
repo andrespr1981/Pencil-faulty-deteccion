@@ -8,6 +8,9 @@ yolo11n.pt
 
 runs/
 
+/train
+/val
+
 # C extensions
 *.so
 
